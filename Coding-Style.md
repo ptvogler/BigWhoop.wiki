@@ -68,7 +68,7 @@ error = initialize_tagtree (&prec_control->tag_inclusion,
                              prec_control->numCbX,
                              prec_control->numCbY,
                              prec_control->numCbZ,
-                             prec_control->numCbTS)
+                             prec_control->numCbTS);
 exit (error);
 
 # Wrong
@@ -76,7 +76,7 @@ error = initialize_tagtree (&prec_control->tag_inclusion,
                             prec_control->numCbX,
                             prec_control->numCbY,
                             prec_control->numCbZ,
-                            prec_control->numCbTS)
+                            prec_control->numCbTS);
 exit (error);
 ```
 
