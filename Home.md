@@ -14,4 +14,4 @@ Key goals of BigWhoop include:
 * **Expandability** – Provides a modular architecture that allows developers to plug in custom wavelet filters, entropy coders, or metadata handlers, facilitating ongoing research and feature extensions.
 * **Applicability** – Handles a broad spectrum of scientific data shapes, from simple vectors (1‑D) and matrices (2‑D) to volumetric fields (3‑D) and spatio‑temporal cubes (4‑D), making it applicable to many domains such as fluid dynamics, climate modeling, and astrophysics.
 
-BigWhoop thus provides a practical, standards‑compliant solution for scientists seeking to accelerate data movement, lower storage costs, and improve overall simulation productivity.
+BigWhoop thus provides a practical solution for scientists seeking to accelerate data movement, lower storage costs, and improve overall simulation productivity.
