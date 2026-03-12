@@ -320,7 +320,7 @@ free_tile (bwc_field *const field)
   ⋮
 }
 ```
-The argument list must be broken into a new line for each argument, with the argument names right aligned, taking into account pointers and const qualifiers:
+If the column limit of 100 characters is exceeded, the argument list must be broken into a new line for each argument, with the argument names right aligned, taking into account pointers and const qualifiers:
 ```c
 static uchar
 initialize_subband (bwc_field            *const  field, 
