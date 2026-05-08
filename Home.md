@@ -1,6 +1,15 @@
 <p align="center">
   <a href="https://code.hlrs.de/TOPIO/BigWhoop">
-    <img alt="BigWhoop" src="https://code.hlrs.de/TOPIO/BigWhoop/raw/branch/main/docs/img/Logo.svg"/>
+    <picture>
+      <source 
+        media="(prefers-color-scheme: dark)" 
+        srcset="https://raw.githubusercontent.com/ptvogler/BigWhoop/main/docs/img/Logo-dark.svg"
+      />
+      <img 
+        alt="BigWhoop" 
+        src="https://raw.githubusercontent.com/ptvogler/BigWhoop/main/docs/img/Logo-light.svg" 
+      />
+    </picture>
   </a>
 </p>
 <h1 align="center">High‑Performance JPEG 2000‑Based Compression for Scientific Simulations</h1>
